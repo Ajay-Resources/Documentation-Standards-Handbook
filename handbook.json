@@ -1,0 +1,21 @@
+{
+  "name": "Documentation Standards Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "engineering-quality",
+  "type": "knowledge-handbook",
+  "description": "Code quality, standards, and engineering excellence",
+  "tags": [
+    "handbook",
+    "standards",
+    "principles",
+    "engineering-quality",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
